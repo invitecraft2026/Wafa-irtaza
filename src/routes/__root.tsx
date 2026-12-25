@@ -57,7 +57,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-const SITE_URL = "https://template1.invitecraft2026.workers.dev";
+const SITE_URL = "https://wafa-irtaza.invitecraft2026.workers.dev";
 const SHARE_IMAGE = `${SITE_URL}/image1.png`;
 const TITLE = "Syeda Wafa Zahra & Syed Muhammad Irtaza · Barat Invitation";
 const DESCRIPTION =
