@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { SectionHeading } from "./SectionHeading";
 import coupleCountdown from "@/assets/image1.png";
 
-const TARGET = new Date("2026-09-07T09:00:00+05:30").getTime();
+// 9 January 2027, 5:30 PM (guests arrival), Pakistan time
+const TARGET = new Date("2027-01-09T17:30:00+05:00").getTime();
 
 function diff(now: number) {
   const d = Math.max(0, TARGET - now);

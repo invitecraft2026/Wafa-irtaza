@@ -54,13 +54,13 @@ function Invitation() {
             {/* <OurStory /> */}
             <Quote />
             <Events />
-            <Gallery />
+            {/* <Gallery /> */}
             <Venue />
             {/* <RSVP /> */}
             <ThankYou />
 
             <footer className="border-t border-rose-gold/20 py-10 text-center text-[10px] tracking-[0.4em] text-deep-brown/50 uppercase">
-              Made with love · K &amp; N · 2026
+              Made with love · W &amp; I · 2027
             </footer>
           </motion.main>
         )}

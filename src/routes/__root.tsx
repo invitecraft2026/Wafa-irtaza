@@ -57,83 +57,48 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
+const SITE_URL = "https://template1.invitecraft2026.workers.dev";
+const SHARE_IMAGE = `${SITE_URL}/image1.png`;
+const TITLE = "Syeda Wafa Zahra & Syed Muhammad Irtaza · Barat Invitation";
+const DESCRIPTION =
+  "Mr. and Mrs. Syed Rafaqat Hussain cordially invite you to the Barat Ceremony of their beloved daughter on Saturday, 9 January 2027 at Traditionz Event Complex, Lahore.";
+const SHORT_DESCRIPTION =
+  "Barat Ceremony · Saturday, 9 January 2027 · Traditionz Event Complex, Lahore";
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
 
-      { title: "Virat Kohli & Anushka Sharma · A Wedding Invitation" },
-      {
-        name: "description",
-        content:
-          "Together with their families, Kowshik Raj & Niroopa Vijayakumar invite you to celebrate their  wedding on 6–7 September in Trichy.",
-      },
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
 
       // Open Graph
-      {
-        property: "og:title",
-        content: "Virat Kohli & Anushka Sharma · A Wedding Invitation",
-      },
-      {
-        property: "og:description",
-        content:
-          "Celebrate our Wedding — 6–7 September at Crystal Convention Centre, Trichy.",
-      },
-      {
-        property: "og:image",
-        content: "https://template1.invitecraft2026.workers.dev/image1.png",
-      },
-      {
-        property: "og:image:width",
-        content: "1200",
-      },
-      {
-        property: "og:image:height",
-        content: "630",
-      },
-      {
-        property: "og:url",
-        content: "https://template1.invitecraft2026.workers.dev/image1.png",
-      },
-      {
-        property: "og:type",
-        content: "website",
-      },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: SHORT_DESCRIPTION },
+      { property: "og:image", content: SHARE_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:type", content: "website" },
 
       // Twitter
-      {
-        name: "twitter:card",
-        content: "summary_large_image",
-      },
-      {
-        name: "twitter:title",
-        content: "Virat Kohli & Anushka Sharma · A Wedding Invitation",
-      },
-      {
-        name: "twitter:description",
-        content: "Celebrate our Wedding — 6–7 September in Trichy.",
-      },
-      {
-        name: "twitter:image",
-        content: "https://template1.invitecraft2026.workers.dev/image1.png",
-      },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: SHORT_DESCRIPTION },
+      { name: "twitter:image", content: SHARE_IMAGE },
     ],
 
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-
-      {
-        rel: "preconnect",
-        href: "https://fonts.googleapis.com",
-      },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
         href: "https://fonts.gstatic.com",
         crossOrigin: "anonymous",
       },
-
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&family=Parisienne&family=Alex+Brush&family=Great+Vibes&display=swap",
@@ -145,7 +110,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
 });
-
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">

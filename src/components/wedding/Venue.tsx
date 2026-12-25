@@ -1,34 +1,13 @@
 import { motion } from "framer-motion";
 import { MapPin, Navigation } from "lucide-react";
-import venue from "@/assets/venue.jpg";
-import coupleSecondary from "@/assets/image3.jpeg";
+import venue from "@/assets/hero-section.jpeg";
 import { SectionHeading } from "./SectionHeading";
 
-const VENUE_QUERY = encodeURIComponent(
-  "Crystal Convention Centre, SF No 108/2 and 108/3, Madurai Road, Kallikudi Village, South, Manikandam, Trichy - 620012",
-);
+const MAP_LINK = "https://maps.app.goo.gl/5mFDwsQQB9Ab4DiW7?g_st=ii";
 
 export function Venue() {
   return (
-    <section className="relative overflow-hidden py-32 px-6">
-      {/* Soft couple photo backdrop */}
-      {/* Soft couple photo backdrop */}
-      <div className="pointer-events-none absolute inset-0">
-        <img
-          src={coupleSecondary}
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full object-cover opacity-[0.32]"
-        />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(180deg, var(--cream) 0%, color-mix(in oklab, var(--cream) 25%, transparent) 22%, color-mix(in oklab, var(--cream) 25%, transparent) 78%, var(--cream) 100%)",
-          }}
-        />
-      </div>
-
+    <section className="relative overflow-hidden py-32 px-6" style={{ backgroundColor: "#F8EDE0" }}>
       <div className="relative z-10">
         <SectionHeading eyebrow="Where We Gather" title="The" italic="Venue" />
 
@@ -42,7 +21,7 @@ export function Venue() {
           <div className="relative min-h-[380px] overflow-hidden">
             <img
               src={venue}
-              alt="Crystal Convention Centre"
+              alt="Traditionz Event Complex"
               className="h-full w-full object-cover"
               loading="lazy"
             />
@@ -56,7 +35,7 @@ export function Venue() {
                 <div
                   className="relative flex h-14 w-14 items-center justify-center rounded-full text-warm-white shadow-lg"
                   style={{
-                    background: "linear-gradient(135deg, var(--rose-gold), var(--deep-brown))",
+                    background: "linear-gradient(135deg, #5A131B, #2E0305)",
                   }}
                 >
                   <MapPin className="h-6 w-6" />
@@ -68,29 +47,28 @@ export function Venue() {
 
           <div className="glass flex flex-col justify-center gap-6 p-10 md:p-14">
             <p className="font-display text-[10px] tracking-[0.5em] text-rose-gold uppercase">
-              Reception & Ceremony
+              Barat Ceremony
             </p>
             <h3 className="font-serif text-4xl leading-tight text-deep-brown md:text-5xl">
-              Crystal <span className="italic text-gradient-gold">Convention Centre</span>
+              Traditionz <span className="italic text-gradient-gold">Event Complex</span>
             </h3>
             <p className="text-deep-brown/75 leading-relaxed">
-              SF No 108/2 and 108/3, Madurai Road, Kallikudi Village, South, Manikandam, Trichy –
-              620012.
+              Bedian Road, near Brankers Avenue Cooperative Housing Society, Lahore.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=${VENUE_QUERY}`}
+                href={MAP_LINK}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-[11px] tracking-[0.35em] text-warm-white uppercase transition-transform hover:scale-[1.02]"
                 style={{
-                  background: "linear-gradient(135deg, var(--rose-gold), var(--deep-brown))",
+                  background: "linear-gradient(135deg, #5A131B, #2E0305)",
                 }}
               >
                 <Navigation className="h-4 w-4" /> Get Directions
               </a>
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=${VENUE_QUERY}`}
+                href={MAP_LINK}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-rose-gold/40 px-6 py-3 text-[11px] tracking-[0.35em] text-deep-brown uppercase"
