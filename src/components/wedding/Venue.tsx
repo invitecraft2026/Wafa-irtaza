@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { MapPin, Navigation } from "lucide-react";
-import venue from "@/assets/venue.jpg";
+import venue from "@/assets/hero-section.jpeg";
 import { SectionHeading } from "./SectionHeading";
 
 const MAP_LINK = "https://maps.app.goo.gl/5mFDwsQQB9Ab4DiW7?g_st=ii";
