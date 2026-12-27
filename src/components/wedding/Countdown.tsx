@@ -53,7 +53,7 @@ export function Countdown() {
 </div>
 
       <div className="relative z-10 max-w-5xl mx-auto">
-        <SectionHeading eyebrow="The Sacred Day Awaits" title="Counting the Moments" />
+        <SectionHeading  title="Counting the Moments" />
         
         {/* Luxury Open Architectural Grid Layout */}
         <div className="mt-20 md:mt-32 grid grid-cols-2 lg:grid-cols-4 gap-y-16 lg:gap-y-0 relative">

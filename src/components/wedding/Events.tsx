@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Calendar, Crown, MapPin, Users, Utensils } from "lucide-react";
 
-const MAROON = "#53070E";
+const MAROON = "#350519";
 const GOLD = "#C9A25D";
 const IVORY = "#FFF6E9";
 
@@ -9,7 +9,7 @@ const VENUE = "Traditionz Event Complex";
 const MAP_LINK = "https://maps.app.goo.gl/5mFDwsQQB9Ab4DiW7?g_st=ii";
 
 const timeline = [
-  { title: "Guests Arrival", time: "5:30 PM", icon: Users },
+  { title: "Guests Arrival", time: "6:00 PM", icon: Users },
   { title: "Arrival of Barat", time: "6:30 PM", icon: Crown },
   { title: "Dinner", time: "8:30 PM", icon: Utensils },
 ];

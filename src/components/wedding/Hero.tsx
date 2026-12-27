@@ -49,7 +49,7 @@ export function Hero() {
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse 85% 55% at 50% 48%, rgba(30,2,6,0.72), rgba(30,2,6,0.45) 55%, rgba(30,2,6,0.1) 100%)",
+            "radial-gradient(ellipse 85% 55% at 50% 48%, rgba(45,4,24,0.72), rgba(45,4,24,0.45) 55%, rgba(45,4,24,0.1) 100%)",
         }}
       />
 
@@ -105,7 +105,7 @@ export function Hero() {
 
         {/* Groom */}
         <motion.h1 {...nameReveal(1.5)} className={nameClass} style={{ color: IVORY, textShadow: SHADOW }}>
-          Syed Muhammad Irtaza Amar
+          Syed Muhammad Irtaza
         </motion.h1>
 
         <Ornament className="mx-auto mt-6 h-8 w-64 opacity-80" />

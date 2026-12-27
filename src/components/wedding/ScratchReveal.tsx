@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Ornament } from "./Ornament";
 import coupleSecondary from "@/assets/image4.jpg";
 
-const MAROON = "#5A131B";
+const MAROON = "#4A0A28";
 const GOLD = "#C9A25D";
 
 export function ScratchReveal() {
@@ -40,7 +40,7 @@ export function ScratchReveal() {
           style={{
             borderRadius: "50%",
             border: `2px solid ${GOLD}`,
-            boxShadow: "0 16px 40px rgba(90,19,27,0.3)",
+            boxShadow: "0 16px 40px rgba(74,10,40,0.3)",
           }}
         >
           <div

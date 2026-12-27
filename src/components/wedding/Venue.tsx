@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { MapPin, Navigation } from "lucide-react";
-import venue from "@/assets/hero-section.jpeg";
+import venue from "@/assets/venue.jpg";
 import { SectionHeading } from "./SectionHeading";
 
 const MAP_LINK = "https://maps.app.goo.gl/5mFDwsQQB9Ab4DiW7?g_st=ii";
@@ -35,7 +35,7 @@ export function Venue() {
                 <div
                   className="relative flex h-14 w-14 items-center justify-center rounded-full text-warm-white shadow-lg"
                   style={{
-                    background: "linear-gradient(135deg, #5A131B, #2E0305)",
+                    background: "linear-gradient(135deg, #4A0A28, #22030F)",
                   }}
                 >
                   <MapPin className="h-6 w-6" />
@@ -62,7 +62,7 @@ export function Venue() {
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-[11px] tracking-[0.35em] text-warm-white uppercase transition-transform hover:scale-[1.02]"
                 style={{
-                  background: "linear-gradient(135deg, #5A131B, #2E0305)",
+                  background: "linear-gradient(135deg, #4A0A28, #22030F)",
                 }}
               >
                 <Navigation className="h-4 w-4" /> Get Directions
