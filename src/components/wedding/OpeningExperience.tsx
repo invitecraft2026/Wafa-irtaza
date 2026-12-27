@@ -1,7 +1,7 @@
 // src/components/wedding/OpeningExperience.tsx
 import { motion, AnimatePresence } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
-import coverImg from "@/assets/cover-image.png";
+import coverImg from "@/assets/first-frame.png";
 import openingVideo from "@/assets/opening-video-2.mp4";
 import heroEndFrame from "@/assets/end_frame.jpg";
 
