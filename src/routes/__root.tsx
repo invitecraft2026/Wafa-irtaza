@@ -59,7 +59,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 
 const SITE_URL = "https://wafa-irtaza.invitecraft2026.workers.dev";
 const SHARE_IMAGE = `${SITE_URL}/image1.png`;
-const TITLE = "Syeda Wafa Zahra & Syed Muhammad Irtaza Ammar · Barat Invitation";
+const TITLE = "Syeda Wafa Zahra & Syed Muhammad Irtaza Amar · Barat Invitation";
 const DESCRIPTION =
   "Mr. and Mrs. Syed Rafaqat Hussain cordially invite you to the Barat Ceremony of their beloved daughter on Saturday, 9 January 2027 at Traditionz Event Complex, Lahore.";
 const SHORT_DESCRIPTION =
