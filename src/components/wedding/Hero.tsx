@@ -105,7 +105,7 @@ export function Hero() {
 
         {/* Groom */}
         <motion.h1 {...nameReveal(1.5)} className={nameClass} style={{ color: IVORY, textShadow: SHADOW }}>
-          Syed Muhammad Irtaza
+          Syed Muhammad Irtaza Ammar
         </motion.h1>
 
         <Ornament className="mx-auto mt-6 h-8 w-64 opacity-80" />

@@ -40,7 +40,7 @@ export function ThankYou() {
         <Ornament className="mx-auto mt-10 h-6 w-56" />
 
         <p className="mt-8 font-serif text-xl italic text-deep-brown/80">
-          — Syed Irtaza &amp; Syeda Wafa
+          — Syed Irtaza Ammar &amp; Syeda Wafa Zahra
         </p>
         <p className="mt-3 text-xs tracking-[0.4em] text-deep-brown/60 uppercase">
           Lahore · 9 January
